@@ -1,0 +1,120 @@
+/**
+ * BeraLab GEO Engine Admin Styles
+ *
+ * @package BeraLabGeoEngine
+ */
+
+.bge-admin-wrap {
+	max-width: 1200px;
+	margin-top: 20px;
+}
+
+.bge-admin-wrap h1 {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.bge-intro-text {
+	font-size: 14px;
+	color: #646970;
+	margin-bottom: 24px;
+}
+
+.bge-dashboard-grid {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 24px;
+	align-items: start;
+}
+
+@media (max-width: 850px) {
+	.bge-dashboard-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.bge-main-column {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 24px;
+	box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.bge-main-column h2 {
+	font-size: 16px;
+	font-weight: 600;
+	margin-top: 24px;
+	margin-bottom: 8px;
+	padding-bottom: 8px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.bge-main-column h2:first-of-type {
+	margin-top: 0;
+}
+
+.bge-main-column .form-table th {
+	width: 220px;
+	font-weight: 600;
+}
+
+.bge-sidebar-column {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.bge-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px;
+	box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.bge-card h3 {
+	margin-top: 0;
+	margin-bottom: 12px;
+	font-size: 14px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	color: #1d2327;
+}
+
+.bge-card hr {
+	border: 0;
+	border-top: 1px solid #dcdcde;
+	margin: 16px 0;
+}
+
+.bge-link-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.bge-link-list li {
+	margin-bottom: 12px;
+}
+
+.bge-endpoint-btn {
+	display: inline-block;
+	margin-top: 4px !important;
+}
+
+.bge-info-card {
+	background: #f0f6fc;
+	border-left: 4px solid #2271b1;
+}
+
+.bge-info-card p {
+	margin: 0;
+	font-size: 13px;
+	line-height: 1.5;
+	color: #1d2327;
+}
