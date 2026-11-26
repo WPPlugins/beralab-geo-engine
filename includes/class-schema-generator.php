@@ -221,6 +221,18 @@ class Schema_Generator {
 	 * @return array|null
 	 */
 	private function build_breadcrumbs_node() {
+		/**
+		 * Filters whether to suppress BeraLab GEO Engine BreadcrumbList schema on WooCommerce single product pages.
+		 *
+		 * WooCommerce natively outputs a complete BreadcrumbList (including product_cat hierarchy)
+		 * alongside its Product schema node.
+		 *
+		 * @param bool $suppress Whether to suppress BreadcrumbList on WooCommerce product pages. Default true.
+		 */
+		if ( function_exists( 'is_product' ) && is_product() && apply_filters( 'beralab_geo_suppress_wc_product_breadcrumbs', true ) ) {
+			return null;
+		}
+
 		$site_url       = esc_url_raw( home_url( '/' ) );
 		$elements       = array();
 		$position       = 1;

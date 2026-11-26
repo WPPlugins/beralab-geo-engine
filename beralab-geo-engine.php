@@ -3,7 +3,7 @@
  * Plugin Name:       BeraLab GEO Engine - Generative Engine Optimization & Structured Data
  * Plugin URI:        https://beralabs.it/beralab-geo-engine/
  * Description:       Optimize your WordPress site for AI search engines (ChatGPT Search, Perplexity AI, Claude, Google Gemini) with semantic JSON-LD Knowledge Graphs and dynamic llms.txt endpoints.
- * Version:           1.0.5
+ * Version:           1.0.6
  * Author:            BeraLab
  * Author URI:        https://beralabs.it
  * License:           GPL-2.0-or-later
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define Plugin Constants.
-define( 'BERALAB_GEO_ENGINE_VERSION', '1.0.5' );
+define( 'BERALAB_GEO_ENGINE_VERSION', '1.0.6' );
 define( 'BERALAB_GEO_ENGINE_FILE', __FILE__ );
 define( 'BERALAB_GEO_ENGINE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BERALAB_GEO_ENGINE_URL', plugin_dir_url( __FILE__ ) );

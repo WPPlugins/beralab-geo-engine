@@ -5,9 +5,9 @@ Author URI: https://beralabs.it
 Donate link: https://beralabs.it
 Tags: geo, generative-ai, schema, json-ld, structured-data
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,6 +67,10 @@ For technical assistance, feature requests, or enterprise support, please reach 
 
 == Changelog ==
 
+= 1.0.6 =
+* Compatibility: Tested and verified up to WordPress 7.2 and PHP 8.5.
+* Fix: Suppressed duplicate BreadcrumbList JSON-LD node on WooCommerce single product pages (filterable via `beralab_geo_suppress_wc_product_breadcrumbs`), preserving WooCommerce's native product_cat + Product structured data.
+
 = 1.0.5 =
 * Security: Added JSON_HEX_TAG, JSON_HEX_AMP, JSON_HEX_APOS, and JSON_HEX_QUOT flags to wp_json_encode() for JSON-LD script-breakout protection.
 * Security: Excluded password-protected posts and pages from /llms.txt and /llms-full.txt endpoints.
@@ -105,6 +109,9 @@ For technical assistance, feature requests, or enterprise support, please reach 
 * Native WordPress Settings API dashboard.
 
 == Upgrade Notice ==
+
+= 1.0.6 =
+WordPress 7.2 compatibility update and WooCommerce product page BreadcrumbList deduplication.
 
 = 1.0.5 =
 Security hardening for JSON-LD output and password-protected content filtering, archive breadcrumb fixes, subdirectory /llms.txt compatibility, and settings preservation.
